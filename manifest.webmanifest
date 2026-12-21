@@ -1,0 +1,18 @@
+{
+  "name": "TAI OEP 2026 · Estudio",
+  "short_name": "TAI 2026",
+  "description": "Temario completo, fichas de resumen, 3.400 preguntas tipo test, 3.400 flashcards y 15 supuestos prácticos para TAI AGE 2026.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e40af",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

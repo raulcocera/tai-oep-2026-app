@@ -1,0 +1,478 @@
+{
+  "generatedAt": "2026-12-17T16:46:09.739Z",
+  "blocks": [
+    {
+      "num": 1,
+      "roman": "I",
+      "slug": "bloque-01",
+      "title": "Organización del Estado y Administración electrónica",
+      "color": "#2563eb",
+      "count": 9
+    },
+    {
+      "num": 2,
+      "roman": "II",
+      "slug": "bloque-02",
+      "title": "Tecnología básica",
+      "color": "#059669",
+      "count": 6
+    },
+    {
+      "num": 3,
+      "roman": "III",
+      "slug": "bloque-03",
+      "title": "Desarrollo de sistemas",
+      "color": "#7c3aed",
+      "count": 9
+    },
+    {
+      "num": 4,
+      "roman": "IV",
+      "slug": "bloque-04",
+      "title": "Sistemas y comunicaciones",
+      "color": "#d97706",
+      "count": 10
+    }
+  ],
+  "topics": [
+    {
+      "key": "bloque-01-tema-01",
+      "code": "I.1",
+      "block": 1,
+      "topic": 1,
+      "title": "Tema 1. La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey.",
+      "shortTitle": "Constitución y Corona",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-02",
+      "code": "I.2",
+      "block": 1,
+      "topic": 2,
+      "title": "Tema 2. Las Cortes Generales: atribuciones del Congreso de los Diputados y del Senado. El Tribunal Constitucional: composición y atribuciones. El Defensor del Pueblo.",
+      "shortTitle": "Cortes, Tribunal Constitucional y Defensor",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-03",
+      "code": "I.3",
+      "block": 1,
+      "topic": 3,
+      "title": "Tema 3. El Gobierno: composición, nombramiento y cese. Las funciones del Gobierno. Relaciones entre el Gobierno y las Cortes Generales.",
+      "shortTitle": "Gobierno y control parlamentario",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-04",
+      "code": "I.4",
+      "block": 1,
+      "topic": 4,
+      "title": "Tema 4. El texto refundido del Estatuto Básico del Empleado Público y demás normativa de aplicación: derechos y deberes, formas de provisión de puestos, promoción interna y carrera profesional; situaciones administrativas, incompatibilidades y régimen sancionador. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.",
+      "shortTitle": "Empleo público, transparencia y Agenda 2030",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-05",
+      "code": "I.5",
+      "block": 1,
+      "topic": 5,
+      "title": "Tema 5. Políticas de igualdad y contra la violencia de género. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico.",
+      "shortTitle": "Igualdad, violencia, discapacidad y dependencia",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-06",
+      "code": "I.6",
+      "block": 1,
+      "topic": 6,
+      "title": "Tema 6. La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España.",
+      "shortTitle": "Sociedad de la información, identidad y firma",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-07",
+      "code": "I.7",
+      "block": 1,
+      "topic": 7,
+      "title": "Tema 7. La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español.",
+      "shortTitle": "Protección de datos, derechos digitales e IA",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-08",
+      "code": "I.8",
+      "block": 1,
+      "topic": 8,
+      "title": "Tema 8. Acceso electrónico de los ciudadanos a los servicios públicos y normativa de desarrollo. La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos. Esquema Nacional de Seguridad y de Interoperabilidad. Guías CCN-STIC 800. Normas técnicas de Interoperabilidad.",
+      "shortTitle": "Procedimientos electrónicos, ENS y ENI",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-01-tema-09",
+      "code": "I.9",
+      "block": 1,
+      "topic": 9,
+      "title": "Tema 9. Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas, canales y puntos de acceso, identificación y autenticación. Infraestructuras y servicios comunes en materia de administración electrónica.",
+      "shortTitle": "Sedes y servicios de administración electrónica",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-02-tema-01",
+      "code": "II.1",
+      "block": 2,
+      "topic": 1,
+      "title": "Tema 1. Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos.",
+      "shortTitle": "Informática básica y arquitectura",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-02-tema-02",
+      "code": "II.2",
+      "block": 2,
+      "topic": 2,
+      "title": "Tema 2. Periféricos: conectividad y administración. Elementos de impresión. Elementos de almacenamiento. Elementos de visualización y digitalización. Elementos de videoconferencia.",
+      "shortTitle": "Periféricos y almacenamiento",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-02-tema-03",
+      "code": "II.3",
+      "block": 2,
+      "topic": 3,
+      "title": "Tema 3. Tipos abstractos y estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros.",
+      "shortTitle": "Estructuras, algoritmos y ficheros",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-02-tema-04",
+      "code": "II.4",
+      "block": 2,
+      "topic": 4,
+      "title": "Tema 4. Sistemas operativos. Características y elementos constitutivos. Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles.",
+      "shortTitle": "Sistemas operativos",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-02-tema-05",
+      "code": "II.5",
+      "block": 2,
+      "topic": 5,
+      "title": "Tema 5. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes.",
+      "shortTitle": "Sistemas gestores de bases de datos",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-02-tema-06",
+      "code": "II.6",
+      "block": 2,
+      "topic": 6,
+      "title": "Tema 6. Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP.",
+      "shortTitle": "IA, inteligencia de negocio y OLAP",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-01",
+      "code": "III.1",
+      "block": 3,
+      "topic": 1,
+      "title": "Tema 1. Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización.",
+      "shortTitle": "Modelado de datos y normalización",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-02",
+      "code": "III.2",
+      "block": 3,
+      "topic": 2,
+      "title": "Tema 2. Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa.",
+      "shortTitle": "Lenguajes y fundamentos de programación",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-03",
+      "code": "III.3",
+      "block": 3,
+      "topic": 3,
+      "title": "Tema 3. Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores.",
+      "shortTitle": "SQL, rutinas y disparadores",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-04",
+      "code": "III.4",
+      "block": 3,
+      "topic": 4,
+      "title": "Tema 4. Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML).",
+      "shortTitle": "Orientación a objetos, UML y patrones",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-05",
+      "code": "III.5",
+      "block": 3,
+      "topic": 5,
+      "title": "Tema 5. Arquitectura Java EE/Jakarta EE y plataforma.NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces.",
+      "shortTitle": "Java EE, Jakarta EE y .NET",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-06",
+      "code": "III.6",
+      "block": 3,
+      "topic": 6,
+      "title": "Tema 6. Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados.",
+      "shortTitle": "Cliente-servidor, servicios web y HTTP",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-07",
+      "code": "III.7",
+      "block": 3,
+      "topic": 7,
+      "title": "Tema 7. Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores y lenguajes de programación web. Lenguajes de script.",
+      "shortTitle": "Aplicaciones web: HTML, CSS, XML y JavaScript",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-08",
+      "code": "III.8",
+      "block": 3,
+      "topic": 8,
+      "title": "Tema 8. Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas.",
+      "shortTitle": "Accesibilidad, usabilidad y desarrollo seguro",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-03-tema-09",
+      "code": "III.9",
+      "block": 3,
+      "topic": 9,
+      "title": "Tema 9. Repositorios: estructura y actualización. Generación de código y documentación. Metodologías de desarrollo de aplicaciones: enfoques clásicos y ágiles. Modelos de integración continua: herramientas y aplicaciones. Pruebas. Programas para control de versiones. Plataformas de desarrollo colaborativo de software.",
+      "shortTitle": "Repositorios, metodologías, CI y pruebas",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-01",
+      "code": "IV.1",
+      "block": 4,
+      "topic": 1,
+      "title": "Tema 1. Administración del sistema operativo y software de base. Actualización, mantenimiento y reparación del sistema operativo.",
+      "shortTitle": "Administración de sistemas operativos",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-02",
+      "code": "IV.2",
+      "block": 4,
+      "topic": 2,
+      "title": "Tema 2. Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario.",
+      "shortTitle": "Bases de datos, copias y virtualización",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-03",
+      "code": "IV.3",
+      "block": 4,
+      "topic": 3,
+      "title": "Tema 3. Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas.",
+      "shortTitle": "Correo, contenedores y nube",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-04",
+      "code": "IV.4",
+      "block": 4,
+      "topic": 4,
+      "title": "Tema 4. Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico.",
+      "shortTitle": "Administración y monitorización de LAN",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-05",
+      "code": "IV.5",
+      "block": 4,
+      "topic": 5,
+      "title": "Tema 5. Conceptos de seguridad de los sistemas de información. Seguridad física. Seguridad lógica. Amenazas y vulnerabilidades. Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario.",
+      "shortTitle": "Seguridad de la información y CPD",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-06",
+      "code": "IV.6",
+      "block": 4,
+      "topic": 6,
+      "title": "Tema 6. Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas.",
+      "shortTitle": "Comunicaciones y medios de transmisión",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-07",
+      "code": "IV.7",
+      "block": 4,
+      "topic": 7,
+      "title": "Tema 7. El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO. Protocolos TCP/IP.",
+      "shortTitle": "OSI y protocolos TCP/IP",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-08",
+      "code": "IV.8",
+      "block": 4,
+      "topic": 8,
+      "title": "Tema 8. Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS.",
+      "shortTitle": "Internet, HTTP y HTTPS",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-09",
+      "code": "IV.9",
+      "block": 4,
+      "topic": 9,
+      "title": "Tema 9. Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario.",
+      "shortTitle": "Seguridad de red, acceso remoto y VPN",
+      "testCount": 100,
+      "flashcardCount": 100
+    },
+    {
+      "key": "bloque-04-tema-10",
+      "code": "IV.10",
+      "block": 4,
+      "topic": 10,
+      "title": "Tema 10. Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión.",
+      "shortTitle": "Redes locales, Ethernet y Wi‑Fi",
+      "testCount": 100,
+      "flashcardCount": 100
+    }
+  ],
+  "supuestos": [
+    {
+      "id": 1,
+      "key": "supuesto-01",
+      "title": "Desarrollo de una aplicación para gestionar pedidos y existencias de material",
+      "questionCount": 20
+    },
+    {
+      "id": 2,
+      "key": "supuesto-02",
+      "title": "Desarrollo de una aplicación para gestionar préstamos de equipamiento",
+      "questionCount": 20
+    },
+    {
+      "id": 3,
+      "key": "supuesto-03",
+      "title": "Desarrollo de una aplicación para tramitar solicitudes de ayuda",
+      "questionCount": 20
+    },
+    {
+      "id": 4,
+      "key": "supuesto-04",
+      "title": "Desarrollo de una aplicación para asistir en la consulta de documentación mediante inteligencia artificial",
+      "questionCount": 20
+    },
+    {
+      "id": 5,
+      "key": "supuesto-05",
+      "title": "Desarrollo de una aplicación para importar y validar registros de inventario",
+      "questionCount": 20
+    },
+    {
+      "id": 6,
+      "key": "supuesto-06",
+      "title": "Desarrollo de una aplicación para tramitar solicitudes electrónicas y emitir justificantes",
+      "questionCount": 20
+    },
+    {
+      "id": 7,
+      "key": "supuesto-07",
+      "title": "Desarrollo de una aplicación para gestionar incidencias y notificar su resolución",
+      "questionCount": 20
+    },
+    {
+      "id": 8,
+      "key": "supuesto-08",
+      "title": "Desarrollo de una aplicación para asignar y revisar expedientes",
+      "questionCount": 20
+    },
+    {
+      "id": 9,
+      "key": "supuesto-09",
+      "title": "Desarrollo de una aplicación para controlar el acceso a expedientes electrónicos",
+      "questionCount": 20
+    },
+    {
+      "id": 10,
+      "key": "supuesto-10",
+      "title": "Desarrollo de una aplicación para gestionar cursos e inscripciones del personal",
+      "questionCount": 20
+    },
+    {
+      "id": 11,
+      "key": "supuesto-11",
+      "title": "Desarrollo de una aplicación para tramitar expedientes y vincular documentos",
+      "questionCount": 20
+    },
+    {
+      "id": 12,
+      "key": "supuesto-12",
+      "title": "Desarrollo de una aplicación para gestionar documentos y controlar sus versiones",
+      "questionCount": 20
+    },
+    {
+      "id": 13,
+      "key": "supuesto-13",
+      "title": "Desarrollo de una aplicación para reservar citas de atención al ciudadano",
+      "questionCount": 20
+    },
+    {
+      "id": 14,
+      "key": "supuesto-14",
+      "title": "Desarrollo de una aplicación para clasificar y localizar solicitudes pendientes",
+      "questionCount": 20
+    },
+    {
+      "id": 15,
+      "key": "supuesto-15",
+      "title": "Desarrollo de una aplicación para registrar y aprobar solicitudes internas de material",
+      "questionCount": 20
+    }
+  ],
+  "stats": {
+    "topics": 34,
+    "testQuestions": 3400,
+    "flashcards": 3400,
+    "supuestos": 15,
+    "supuestoQuestions": 300
+  }
+}
