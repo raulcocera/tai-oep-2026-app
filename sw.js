@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tai-oep-2026-v1';
+const CACHE_NAME = 'tai-oep-2026-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
